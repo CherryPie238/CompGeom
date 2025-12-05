@@ -1,0 +1,141 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "PlaneGeometry",
+					"jsonFile" : "directory-PlaneGeometry-Debug-250b44052eb36696250e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "PlaneGeometry",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "Viewer2d",
+					"jsonFile" : "directory-Viewer2d-Debug-6e1861c1285e82aa94eb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "Viewer2d",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Task10"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "PlaneGeometry",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "Viewer2d",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "PlaneGeometry::@ee27566ef075053a964c",
+					"jsonFile" : "target-PlaneGeometry-Debug-f94358083682ea972be8.json",
+					"name" : "PlaneGeometry",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "PolyIntersectionArbitraryViewer::@a2a7ec4ddacdacd49d86",
+					"jsonFile" : "target-PolyIntersectionArbitraryViewer-Debug-3f2b34de699848521f82.json",
+					"name" : "PolyIntersectionArbitraryViewer",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "PolyIntersectionArbitraryViewer_autogen::@a2a7ec4ddacdacd49d86",
+					"jsonFile" : "target-PolyIntersectionArbitraryViewer_autogen-Debug-224cfd72f08dc80d9136.json",
+					"name" : "PolyIntersectionArbitraryViewer_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "PolyIntersectionArbitraryViewer_autogen_timestamp_deps::@a2a7ec4ddacdacd49d86",
+					"jsonFile" : "target-PolyIntersectionArbitraryViewer_autogen_timestamp_deps-Debug-35a3f24bf85bb2fdeba9.json",
+					"name" : "PolyIntersectionArbitraryViewer_autogen_timestamp_deps",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "D:/Qt/Projects/10"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

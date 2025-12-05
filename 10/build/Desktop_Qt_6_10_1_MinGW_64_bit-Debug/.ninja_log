@@ -1,0 +1,13 @@
+# ninja log v6
+4	1211	7866739568846455	build.ninja	ba1bfe53cf488c61
+55	911	7866739572275520	PlaneGeometry/CMakeFiles/PlaneGeometry.dir/src/Geometry.cpp.obj	767ae2e9f86b8449
+913	1630	7866739580849292	PlaneGeometry/libPlaneGeometry.a	a29876f2810fb40
+1630	2721	7866739597720555	Viewer2d/PolyIntersectionArbitraryViewer_autogen/timestamp	30f1d832f374f1f
+1630	2721	7866739597720555	Viewer2d/PolyIntersectionArbitraryViewer_autogen/mocs_compilation.cpp	30f1d832f374f1f
+1630	2721	7866739597720555	D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/PolyIntersectionArbitraryViewer_autogen/timestamp	30f1d832f374f1f
+1630	2721	7866739597720555	D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/PolyIntersectionArbitraryViewer_autogen/mocs_compilation.cpp	30f1d832f374f1f
+2731	6658	7866739599033584	Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer.dir/main.cpp.obj	d4b2b5a4c4f25ec8
+2725	6805	7866739598973579	Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer.dir/PolyIntersectionArbitraryViewer_autogen/mocs_compilation.cpp.obj	b705385441414e13
+2737	7022	7866739599085217	Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer.dir/MainWindow.cpp.obj	edbd159d2b70e76d
+2742	7679	7866739599145207	Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer.dir/CanvasWidget.cpp.obj	2606ffd18e4d80b6
+7679	8240	7866739648519017	Viewer2d/PolyIntersectionArbitraryViewer.exe	185fcc8130e6f8e6

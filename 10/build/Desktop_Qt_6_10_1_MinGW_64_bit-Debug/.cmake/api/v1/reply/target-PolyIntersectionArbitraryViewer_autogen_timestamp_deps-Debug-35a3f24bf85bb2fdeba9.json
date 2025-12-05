@@ -1,0 +1,38 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"Viewer2d/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "PlaneGeometry::@ee27566ef075053a964c"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "PolyIntersectionArbitraryViewer_autogen_timestamp_deps::@a2a7ec4ddacdacd49d86",
+	"isGeneratorProvided" : true,
+	"name" : "PolyIntersectionArbitraryViewer_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "Viewer2d",
+		"source" : "Viewer2d"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

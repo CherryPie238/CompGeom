@@ -1,0 +1,10 @@
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/PlaneGeometry/CMakeFiles/PlaneGeometry.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/PlaneGeometry/CMakeFiles/edit_cache.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/PlaneGeometry/CMakeFiles/rebuild_cache.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/CMakeFiles/edit_cache.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/CMakeFiles/rebuild_cache.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer_autogen_timestamp_deps.dir
+D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/CMakeFiles/PolyIntersectionArbitraryViewer_autogen.dir

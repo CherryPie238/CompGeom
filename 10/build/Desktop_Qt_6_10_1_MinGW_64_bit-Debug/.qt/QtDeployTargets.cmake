@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGET_PlaneGeometry_FILE D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/PlaneGeometry/libPlaneGeometry.a)
+set(__QT_DEPLOY_TARGET_PlaneGeometry_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_PolyIntersectionArbitraryViewer_FILE D:/Qt/Projects/10/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Viewer2d/PolyIntersectionArbitraryViewer.exe)
+set(__QT_DEPLOY_TARGET_PolyIntersectionArbitraryViewer_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_PolyIntersectionArbitraryViewer_RUNTIME_DLLS D:/Qt/6.10.1/mingw_64/bin/Qt6Widgets.dll;D:/Qt/6.10.1/mingw_64/bin/Qt6Gui.dll;D:/Qt/6.10.1/mingw_64/bin/Qt6Core.dll)
